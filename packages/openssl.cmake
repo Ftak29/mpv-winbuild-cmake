@@ -28,6 +28,7 @@ ExternalProject_Add(openssl
         no-camellia
         enable-zstd
         no-capieng
+        enable-winstore
         no-shared
         no-rmd160
         no-module
@@ -44,7 +45,6 @@ ExternalProject_Add(openssl
         no-cast
         no-seed
         no-aria
-        no-err
         no-dso
         no-dsa
         no-srp
