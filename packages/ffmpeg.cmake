@@ -52,6 +52,8 @@ ExternalProject_Add(ffmpeg
     UPDATE_COMMAND ""
     PATCH_COMMAND
         python3 ${CMAKE_CURRENT_SOURCE_DIR}/ffmpeg-0001-tvez-cc1-service-filter.py <SOURCE_DIR>
+    COMMAND
+        python3 ${CMAKE_CURRENT_SOURCE_DIR}/ffmpeg-0002-tvez-windows-root-store.py <SOURCE_DIR>
     CONFIGURE_COMMAND ${EXEC} CONF=1 <SOURCE_DIR>/configure
         --cross-prefix=${TARGET_ARCH}-
         --prefix=${MINGW_INSTALL_PREFIX}
